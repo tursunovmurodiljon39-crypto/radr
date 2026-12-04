@@ -1,0 +1,12 @@
+streamlit>=1.40
+opencv-python-headless>=4.9
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+scikit-learn>=1.4
+easyocr>=1.7.1
+Pillow>=10.0
+# Optional (YOLO mode, only if you have models/plate.pt):
+# ultralytics>=8.2
+# Optional (OCR fallback if EasyOCR is unavailable):
+# pytesseract>=0.3.10
